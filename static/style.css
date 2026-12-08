@@ -2321,3 +2321,41 @@ table.notify .ui_list_odd {
   padding-bottom: 8px;
   margin-bottom: 30px;
 }
+
+/*************************************************************************
+ * Small screens (phones): minimal readability fixes, desktop unchanged
+ */
+
+@media screen and (max-width: 600px) {
+  /* 10pt (13.3px) is too small to read on a phone */
+  body, th, td {
+    font-size: 15px;
+  }
+  /* keep the top bar at its current size (it is 115% of the body font) */
+  .topbar {
+    font-size: 15px;
+  }
+  /* below 16px iOS zooms into the page when a field gets focus */
+  input[type=text],
+  input[type=password],
+  input[type=submit],
+  textarea,
+  select {
+    font-size: 16px;
+    min-height: 36px;
+  }
+  /* show full initiative names instead of cutting them off */
+  .initiative .name.ellipsis {
+    white-space: normal;
+  }
+  /* less indentation, so long texts get more of the narrow screen */
+  .suggestion_content,
+  .member_statement,
+  .draft_content {
+    border-left-width: 4px;
+  }
+  .wiki ul,
+  .wiki ol {
+    padding-left: 1.5em;
+  }
+}
