@@ -1013,4 +1013,10 @@ form.vertical input[type="submit"] {
   form.vertical input[type="submit"] {
     margin-left: 0 !important;
   }
+  /* keep each action pill on one line instead of breaking it apart */
+  .actions a {
+    display: inline-block;
+    white-space: nowrap;
+    margin-bottom: 4px;
+  }
 }
