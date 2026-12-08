@@ -995,3 +995,28 @@ form.vertical input[type="submit"] {
                                                                                                                                             .member_thumb.in_delegation_chain > a { background-color: rgb(255, 221, 170); }
 
                                                                                                                                                 .spaceicon { vertical-align: baseline !important; }
+
+/* Small screens (phones): the fixed 1000px width made every page scroll sideways */
+@media screen and (max-width: 1000px) {
+  .topbar, .main, .page_head, .footer, .layout_notice, .layout_error {
+    width: auto;
+  }
+  input, textarea, select {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+@media screen and (max-width: 720px) {
+  .event_info {
+    width: auto !important;
+  }
+  form.vertical input[type="submit"] {
+    margin-left: 0 !important;
+  }
+  /* keep each action pill on one line instead of breaking it apart */
+  .actions a {
+    display: inline-block;
+    white-space: nowrap;
+    margin-bottom: 4px;
+  }
+}
